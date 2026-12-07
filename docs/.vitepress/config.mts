@@ -318,6 +318,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: '名企面经专栏总览', link: '/interview/experiences/' },
+            { text: '2026-W50 周报', link: '/interview/experiences/2026-w50' },
             { text: '2026-W49 周报', link: '/interview/experiences/2026-w49' },
             { text: '2026-W48 周报', link: '/interview/experiences/2026-w48' },
             { text: '2026-W47 周报', link: '/interview/experiences/2026-w47' },
